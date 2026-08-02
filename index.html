@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<title>Myanmar Runner</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="game-container">
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- HUD -->
+    <div id="hud">
+      <div id="score-box">Score: <span id="score">0</span></div>
+      <div id="coin-box">🪙 <span id="coins">0</span></div>
+    </div>
+
+    <!-- Start screen -->
+    <div id="start-screen" class="screen">
+      <h1>Myanmar Runner</h1>
+      <p>Tap anywhere to jump</p>
+      <button id="start-btn">Start</button>
+    </div>
+
+    <!-- Game over screen -->
+    <div id="gameover-screen" class="screen hidden">
+      <h1>Game Over</h1>
+      <p>Score: <span id="final-score">0</span></p>
+      <p>Best: <span id="best-score">0</span></p>
+      <button id="restart-btn">Restart</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
